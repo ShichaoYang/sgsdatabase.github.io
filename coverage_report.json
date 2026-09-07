@@ -1,0 +1,390 @@
+{
+  "generatedAt": "2026-09-07T09:36:23.162277+00:00",
+  "snapshot": "audit_20260907",
+  "sourceRecords": 7502,
+  "uniqueSkins": 5683,
+  "multiServerSkins": 1037,
+  "withoutImages": 53,
+  "servers": [
+    {
+      "server": "sgs",
+      "articles": 7223,
+      "fileIndex": 7088,
+      "skinCategory": 1936,
+      "generalPages": 820,
+      "records": 2525,
+      "discovery": {
+        "skin-category": 1936,
+        "general-page": 548,
+        "file-index": 41
+      },
+      "skippedCategoryPages": [],
+      "unassignedArtFiles": [],
+      "missingImage": [
+        {
+          "page": "刘盼兮",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%88%98%E7%9B%BC%E5%85%AE"
+        },
+        {
+          "page": "刘桢",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%88%98%E6%A1%A2"
+        },
+        {
+          "page": "吕伯奢",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%90%95%E4%BC%AF%E5%A5%A2"
+        },
+        {
+          "page": "威关银屏",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%A8%81%E5%85%B3%E9%93%B6%E5%B1%8F"
+        },
+        {
+          "page": "威曹彰",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%A8%81%E6%9B%B9%E5%BD%B0"
+        },
+        {
+          "page": "孙和",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%AD%99%E5%92%8C"
+        },
+        {
+          "page": "孙峻",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%AD%99%E5%B3%BB"
+        },
+        {
+          "page": "崔芷",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%B4%94%E8%8A%B7"
+        },
+        {
+          "page": "张昭",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%BC%A0%E6%98%AD"
+        },
+        {
+          "page": "张仲景",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E5%BC%A0%E4%BB%B2%E6%99%AF"
+        },
+        {
+          "page": "星诸葛瑾",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E6%98%9F%E8%AF%B8%E8%91%9B%E7%91%BE"
+        },
+        {
+          "page": "李娴",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E6%9D%8E%E5%A8%B4"
+        },
+        {
+          "page": "桥公",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E6%A1%A5%E5%85%AC"
+        },
+        {
+          "page": "武陆抗",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E6%AD%A6%E9%99%86%E6%8A%97"
+        },
+        {
+          "page": "王元姬",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E7%8E%8B%E5%85%83%E5%A7%AC"
+        },
+        {
+          "page": "王笙",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E7%8E%8B%E7%AC%99"
+        },
+        {
+          "page": "羊徽瑜",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E7%BE%8A%E5%BE%BD%E7%91%9C"
+        },
+        {
+          "page": "罗宪",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E7%BD%97%E5%AE%AA"
+        },
+        {
+          "page": "蒋琬",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E8%92%8B%E7%90%AC"
+        },
+        {
+          "page": "谋杨奉",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E8%B0%8B%E6%9D%A8%E5%A5%89"
+        },
+        {
+          "page": "谋程普",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E8%B0%8B%E7%A8%8B%E6%99%AE"
+        },
+        {
+          "page": "谋马谡",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E8%B0%8B%E9%A9%AC%E8%B0%A1"
+        },
+        {
+          "page": "谋钟会",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E8%B0%8B%E9%92%9F%E4%BC%9A"
+        },
+        {
+          "page": "费祎",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E8%B4%B9%E7%A5%8E"
+        },
+        {
+          "page": "邓晚棠",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E9%82%93%E6%99%9A%E6%A3%A0"
+        },
+        {
+          "page": "陈祗",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E9%99%88%E7%A5%97"
+        },
+        {
+          "page": "陆文漪",
+          "sourceUrl": "https://wiki.biligame.com/sgs/%E9%99%86%E6%96%87%E6%BC%AA"
+        }
+      ]
+    },
+    {
+      "server": "msgs",
+      "articles": 5491,
+      "fileIndex": 10937,
+      "skinCategory": 1327,
+      "generalPages": 739,
+      "records": 2491,
+      "discovery": {
+        "skin-category": 1327,
+        "template-or-properties": 1,
+        "general-page": 942,
+        "file-index": 221
+      },
+      "skippedCategoryPages": [],
+      "unassignedArtFiles": [],
+      "missingImage": [
+        {
+          "page": "守殁枭寒*黄祖",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%AE%88%E6%AE%81%E6%9E%AD%E5%AF%92*%E9%BB%84%E7%A5%96"
+        },
+        {
+          "page": "所向披靡*孙坚",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E6%89%80%E5%90%91%E6%8A%AB%E9%9D%A1*%E5%AD%99%E5%9D%9A"
+        },
+        {
+          "page": "丁夫人",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E4%B8%81%E5%A4%AB%E4%BA%BA"
+        },
+        {
+          "page": "佳人子丹",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E4%BD%B3%E4%BA%BA%E5%AD%90%E4%B8%B9"
+        },
+        {
+          "page": "势曹爽",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%8A%BF%E6%9B%B9%E7%88%BD"
+        },
+        {
+          "page": "势张任",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%8A%BF%E5%BC%A0%E4%BB%BB"
+        },
+        {
+          "page": "劫煞星",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%8A%AB%E7%85%9E%E6%98%9F"
+        },
+        {
+          "page": "势夏侯霸",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%8A%BF%E5%A4%8F%E4%BE%AF%E9%9C%B8"
+        },
+        {
+          "page": "势吕壹",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%8A%BF%E5%90%95%E5%A3%B9"
+        },
+        {
+          "page": "势陈群",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%8A%BF%E9%99%88%E7%BE%A4"
+        },
+        {
+          "page": "夏侯楙",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%A4%8F%E4%BE%AF%E6%A5%99"
+        },
+        {
+          "page": "夏侯徽",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%A4%8F%E4%BE%AF%E5%BE%BD"
+        },
+        {
+          "page": "地咒巫祭",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%9C%B0%E5%92%92%E5%B7%AB%E7%A5%AD"
+        },
+        {
+          "page": "天候孔明",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%A4%A9%E5%80%99%E5%AD%94%E6%98%8E"
+        },
+        {
+          "page": "天煞星",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%A4%A9%E7%85%9E%E6%98%9F"
+        },
+        {
+          "page": "姜维（守卫剑阁2026）（烬略）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%A7%9C%E7%BB%B4%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E7%83%AC%E7%95%A5%EF%BC%89"
+        },
+        {
+          "page": "姜维（守卫剑阁2026）（夙志）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%A7%9C%E7%BB%B4%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E5%A4%99%E5%BF%97%EF%BC%89"
+        },
+        {
+          "page": "姜维（守卫剑阁2026）（覆策）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%A7%9C%E7%BB%B4%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E8%A6%86%E7%AD%96%EF%BC%89"
+        },
+        {
+          "page": "姜维（守卫剑阁2026）（焚魂）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%A7%9C%E7%BB%B4%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E7%84%9A%E9%AD%82%EF%BC%89"
+        },
+        {
+          "page": "寒渊水羌",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%AF%92%E6%B8%8A%E6%B0%B4%E7%BE%8C"
+        },
+        {
+          "page": "巧魁儁义",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E5%B7%A7%E9%AD%81%E5%84%81%E4%B9%89"
+        },
+        {
+          "page": "断狱仲达",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E6%96%AD%E7%8B%B1%E4%BB%B2%E8%BE%BE"
+        },
+        {
+          "page": "浴火士元",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E6%B5%B4%E7%81%AB%E5%A3%AB%E5%85%83"
+        },
+        {
+          "page": "烈帝玄德",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E7%83%88%E5%B8%9D%E7%8E%84%E5%BE%B7"
+        },
+        {
+          "page": "灾煞星",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E7%81%BE%E7%85%9E%E6%98%9F"
+        },
+        {
+          "page": "灵雎（竭雠）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E7%81%B5%E9%9B%8E%EF%BC%88%E7%AB%AD%E9%9B%A0%EF%BC%89"
+        },
+        {
+          "page": "疑伏寿",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E7%96%91%E4%BC%8F%E5%AF%BF"
+        },
+        {
+          "page": "疑吕伯奢",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E7%96%91%E5%90%95%E4%BC%AF%E5%A5%A2"
+        },
+        {
+          "page": "疑荀彧",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E7%96%91%E8%8D%80%E5%BD%A7"
+        },
+        {
+          "page": "疑蒋干",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E7%96%91%E8%92%8B%E5%B9%B2"
+        },
+        {
+          "page": "绝尘妙才",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E7%BB%9D%E5%B0%98%E5%A6%99%E6%89%8D"
+        },
+        {
+          "page": "胡渊（守卫剑阁2026）（奋进）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E8%83%A1%E6%B8%8A%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E5%A5%8B%E8%BF%9B%EF%BC%89"
+        },
+        {
+          "page": "胡烈（守卫剑阁2026）（奋进）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E8%83%A1%E7%83%88%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E5%A5%8B%E8%BF%9B%EF%BC%89"
+        },
+        {
+          "page": "胡渊（守卫剑阁2026）（进讨）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E8%83%A1%E6%B8%8A%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E8%BF%9B%E8%AE%A8%EF%BC%89"
+        },
+        {
+          "page": "胡烈（守卫剑阁2026）（进讨）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E8%83%A1%E7%83%88%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E8%BF%9B%E8%AE%A8%EF%BC%89"
+        },
+        {
+          "page": "胡渊（守卫剑阁2026）（锋势）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E8%83%A1%E6%B8%8A%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E9%94%8B%E5%8A%BF%EF%BC%89"
+        },
+        {
+          "page": "胡烈（守卫剑阁2026）（锋势）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E8%83%A1%E7%83%88%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E9%94%8B%E5%8A%BF%EF%BC%89"
+        },
+        {
+          "page": "胡渊（守卫剑阁2026）（怒斩）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E8%83%A1%E6%B8%8A%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E6%80%92%E6%96%A9%EF%BC%89"
+        },
+        {
+          "page": "胡烈（守卫剑阁2026）（规诫）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E8%83%A1%E7%83%88%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E8%A7%84%E8%AF%AB%EF%BC%89"
+        },
+        {
+          "page": "钟会（守卫剑阁2026）（逆命）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E9%92%9F%E4%BC%9A%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E9%80%86%E5%91%BD%EF%BC%89"
+        },
+        {
+          "page": "钟会（守卫剑阁2026）（仗势）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E9%92%9F%E4%BC%9A%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E4%BB%97%E5%8A%BF%EF%BC%89"
+        },
+        {
+          "page": "钟会（守卫剑阁2026）（胁制）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E9%92%9F%E4%BC%9A%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E8%83%81%E5%88%B6%EF%BC%89"
+        },
+        {
+          "page": "钟会（守卫剑阁2026）（蚀界）",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E9%92%9F%E4%BC%9A%EF%BC%88%E5%AE%88%E5%8D%AB%E5%89%91%E9%98%812026%EF%BC%89%EF%BC%88%E8%9A%80%E7%95%8C%EF%BC%89"
+        },
+        {
+          "page": "青门羌卫",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E9%9D%92%E9%97%A8%E7%BE%8C%E5%8D%AB"
+        },
+        {
+          "page": "高翔",
+          "sourceUrl": "https://wiki.biligame.com/msgs/%E9%AB%98%E7%BF%94"
+        }
+      ]
+    },
+    {
+      "server": "sgsol",
+      "articles": 5648,
+      "fileIndex": 4004,
+      "skinCategory": 1589,
+      "generalPages": 632,
+      "records": 2486,
+      "discovery": {
+        "skin-category": 1589,
+        "file-index": 626,
+        "general-page": 271
+      },
+      "skippedCategoryPages": [],
+      "unassignedArtFiles": [],
+      "missingImage": [
+        {
+          "page": "我剑既出*谋袁绍",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E6%88%91%E5%89%91%E6%97%A2%E5%87%BA*%E8%B0%8B%E8%A2%81%E7%BB%8D"
+        },
+        {
+          "page": "朔虎衔锋*曹纯",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E6%9C%94%E8%99%8E%E8%A1%94%E9%94%8B*%E6%9B%B9%E7%BA%AF"
+        },
+        {
+          "page": "横槊临江*界曹操",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E6%A8%AA%E6%A7%8A%E4%B8%B4%E6%B1%9F*%E7%95%8C%E6%9B%B9%E6%93%8D"
+        },
+        {
+          "page": "清扬婉兮*李婉",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E6%B8%85%E6%89%AC%E5%A9%89%E5%85%AE*%E6%9D%8E%E5%A9%89"
+        },
+        {
+          "page": "点墨生龙*张芝",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E7%82%B9%E5%A2%A8%E7%94%9F%E9%BE%99*%E5%BC%A0%E8%8A%9D"
+        },
+        {
+          "page": "颠覆珍珑*谋贾诩",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E9%A2%A0%E8%A6%86%E7%8F%8D%E7%8F%91*%E8%B0%8B%E8%B4%BE%E8%AF%A9"
+        },
+        {
+          "page": "飒沓绯霜*鲍三娘",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E9%A3%92%E6%B2%93%E7%BB%AF%E9%9C%9C*%E9%B2%8D%E4%B8%89%E5%A8%98"
+        },
+        {
+          "page": "樊氏",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E6%A8%8A%E6%B0%8F"
+        },
+        {
+          "page": "界朱桓",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E7%95%8C%E6%9C%B1%E6%A1%93"
+        },
+        {
+          "page": "谋周瑜",
+          "sourceUrl": "https://wiki.biligame.com/sgsol/%E8%B0%8B%E5%91%A8%E7%91%9C"
+        }
+      ]
+    }
+  ]
+}

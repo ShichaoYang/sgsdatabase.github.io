@@ -1,84 +1,42 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
   <title>三服皮肤合集</title>
-  <style>
-    :root { color-scheme: light; --bg:#f6f7f9; --panel:#fff; --panel-soft:#eef2f6; --text:#20242a; --muted:#66707c; --line:#dce2e8; --accent:#226a7a; --accent-weak:#dff0f3; --shadow:0 10px 30px rgba(31,42,55,.12); }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font-family:"Microsoft YaHei","Segoe UI",sans-serif; }
-    header { position:sticky; top:0; z-index:20; background:rgba(246,247,249,.96); border-bottom:1px solid var(--line); backdrop-filter:blur(10px); }
-    .wrap { width:min(1440px, calc(100% - 32px)); margin:0 auto; }
-    .topbar { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:18px 0 12px; }
-    h1 { margin:0; font-size:24px; font-weight:760; }
-    .sub { color:var(--muted); font-size:13px; margin-top:4px; }
-    .stats { display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end; }
-    .stat { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:8px 10px; min-width:86px; }
-    .stat b { display:block; font-size:18px; }
-    .stat span { color:var(--muted); font-size:12px; }
-    .filters { display:grid; grid-template-columns:minmax(220px,1.6fr) repeat(4,minmax(130px,.8fr)) auto auto; gap:10px; padding:0 0 14px; }
-    input, select, button { height:38px; border:1px solid var(--line); background:var(--panel); color:var(--text); border-radius:8px; padding:0 11px; font:inherit; font-size:14px; }
-    button { cursor:pointer; }
-    button.active { border-color:var(--accent); background:var(--accent-weak); color:#154c57; }
-    main { padding:18px 0 34px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(184px,1fr)); gap:14px; }
-    .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; min-width:0; }
-    .thumbBtn { display:flex; align-items:center; justify-content:center; width:100%; min-height:180px; height:auto; padding:8px; border:0; border-radius:0; background:#e8edf2; overflow:hidden; }
-    .thumbBtn img { width:auto; max-width:100%; height:auto; display:block; transition:transform .18s ease; }
-    .thumbBtn:hover img { transform:scale(1.025); }
-    .noImage { height:248px; display:grid; place-items:center; color:var(--muted); background:#edf1f5; font-size:13px; }
-    .cardBody { padding:10px 10px 11px; }
-    .skinName { font-weight:740; line-height:1.3; word-break:break-word; }
-    .general { color:var(--muted); margin-top:4px; font-size:13px; }
-    .meta { display:flex; gap:6px; flex-wrap:wrap; margin-top:9px; }
-    .tag { border:1px solid var(--line); background:var(--panel-soft); border-radius:999px; padding:3px 7px; font-size:12px; color:#33404c; line-height:1.2; }
-    .artist { color:var(--muted); font-size:12px; margin-top:8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-    .tableWrap { display:none; background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:auto; }
-    table { border-collapse:collapse; width:100%; min-width:980px; }
-    th,td { padding:9px 10px; border-bottom:1px solid var(--line); text-align:left; font-size:13px; vertical-align:middle; }
-    th { position:sticky; top:0; background:#f0f3f6; z-index:1; }
-    .mini { width:48px; height:62px; object-fit:contain; object-position:center; border-radius:6px; cursor:zoom-in; display:block; background:#eef2f6; }
-    .empty { padding:56px; text-align:center; color:var(--muted); background:var(--panel); border:1px solid var(--line); border-radius:8px; }
-    .lightbox { position:fixed; inset:0; z-index:80; display:none; align-items:center; justify-content:center; background:rgba(10,18,25,.72); padding:28px; }
-    .lightbox.open { display:flex; }
-    .lightboxPanel { position:relative; max-width:calc(100vw - 56px); max-height:calc(100vh - 56px); background:#111820; border-radius:8px; box-shadow:var(--shadow); overflow:visible; display:flex; flex-direction:column; align-items:center; }
-    .lightboxPanel img { width:auto; height:auto; max-width:calc(100vw - 56px); max-height:calc(100vh - 104px); display:block; object-fit:contain; }
-    .lightboxCaption { width:100%; padding:10px 44px 10px 12px; color:white; background:rgba(0,0,0,.62); font-size:14px; }
-    .closeBtn { position:absolute; top:10px; right:10px; width:34px; height:34px; border-radius:50%; border:1px solid rgba(255,255,255,.35); background:rgba(0,0,0,.5); color:white; font-size:22px; line-height:30px; padding:0; z-index:2; }
-    @media (max-width:980px) { .filters{grid-template-columns:1fr 1fr;} .topbar{align-items:flex-start; flex-direction:column;} .stats{justify-content:flex-start;} }
-    @media (max-width:560px) { .wrap{width:min(100% - 20px,1440px);} .filters{grid-template-columns:1fr;} .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px;} .thumbBtn{min-height:150px;} .noImage{height:212px;} }
-  </style>
+  <link rel="stylesheet" href="gallery.css">
 </head>
 <body>
-  <header><div class="wrap"><div class="topbar"><div><h1>三服皮肤合集</h1><div class="sub" id="subtitle">读取数据中</div></div><div class="stats" id="stats"></div></div><div class="filters"><input id="searchInput" placeholder="搜索皮肤、武将、画师" /><select id="serverFilter"><option value="">全部服务器</option></select><select id="qualityFilter"><option value="">全部品质</option></select><select id="artistFilter"><option value="">全部画师</option></select><select id="sortSelect"><option value="newest">从新到旧</option><option value="quality">品质排序</option><option value="server">服务器排序</option><option value="general">武将排序</option><option value="skin">皮肤排序</option><option value="artist">画师排序</option></select><button id="gridBtn" class="active" title="卡片视图">卡片</button><button id="tableBtn" title="表格视图">表格</button></div></div></header>
-  <main class="wrap"><div id="gridView" class="grid"></div><div id="tableView" class="tableWrap"></div><div id="emptyView" class="empty" style="display:none">没有匹配结果</div></main>
-  <div id="lightbox" class="lightbox" aria-hidden="true"><div class="lightboxPanel"><button id="closeLightbox" class="closeBtn" aria-label="关闭">×</button><img id="lightboxImage" alt="" /><div id="lightboxCaption" class="lightboxCaption"></div></div></div>
-  
-  <script>
-    const EMBEDDED_DATA = null;
-    const QUALITY_RANK = {"至尊":12,"典藏":11,"限定":10,"传说":9,"史诗":8,"稀有":7,"精良":6,"普通":5,"绝版":4,"动态":3,"静态":2,"默认":1,"未知":0};
-    const state = { q:"", server:"", quality:"", artist:"", sort:"newest", view:"grid" };
-    let rows = [];
-    const $ = (id) => document.getElementById(id);
-    const esc = (value) => String(value ?? "").replace(/[&<>'"]/g, (ch) => ({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[ch]));
-    const firstImage = (row) => Array.isArray(row.imageUrls) && row.imageUrls.length ? row.imageUrls[0] : "";
-    function cleanArtist(value) { const text = String(value || "").trim(); if (!text || /台词|配音|技能|\{\{|\|/.test(text) || text.length > 40) return ""; return text; }
-    function dateKey(row) { return row.sortTimestamp || row.categoryTimestamp || ""; }
-    async function loadData() { if (EMBEDDED_DATA) return EMBEDDED_DATA; const embedded = $("embeddedData"); if (embedded) return JSON.parse(embedded.textContent); const res = await fetch("batch_skin_api_trial.json", { cache:"no-store" }); if (!res.ok) throw new Error("JSON 读取失败"); return res.json(); }
-    function uniqueValues(field, transform = (x) => x) { return [...new Set(rows.map((row) => transform(row[field], row)).filter(Boolean))].sort((a,b) => a.localeCompare(b,"zh-Hans-CN")); }
-    function fillSelect(id, values, firstLabel) { const el = $(id); el.innerHTML = `<option value="">${firstLabel}</option>` + values.map((v) => `<option value="${esc(v)}">${esc(v)}</option>`).join(""); }
-    function initFilters() { fillSelect("serverFilter", uniqueValues("server"), "全部服务器"); fillSelect("qualityFilter", uniqueValues("quality"), "全部品质"); fillSelect("artistFilter", uniqueValues("artist", cleanArtist), "全部画师"); }
-    function compareRows(a,b) { if (state.sort === "newest") return dateKey(b).localeCompare(dateKey(a)) || a.generalName.localeCompare(b.generalName,"zh-Hans-CN"); if (state.sort === "quality") return (QUALITY_RANK[b.quality] || 0) - (QUALITY_RANK[a.quality] || 0) || dateKey(b).localeCompare(dateKey(a)); if (state.sort === "server") return a.server.localeCompare(b.server,"zh-Hans-CN") || dateKey(b).localeCompare(dateKey(a)); if (state.sort === "general") return a.generalName.localeCompare(b.generalName,"zh-Hans-CN") || dateKey(b).localeCompare(dateKey(a)); if (state.sort === "skin") return a.skinName.localeCompare(b.skinName,"zh-Hans-CN") || dateKey(b).localeCompare(dateKey(a)); if (state.sort === "artist") return cleanArtist(a.artist).localeCompare(cleanArtist(b.artist),"zh-Hans-CN") || dateKey(b).localeCompare(dateKey(a)); return 0; }
-    function filteredRows() { const q = state.q.trim().toLowerCase(); return rows.filter((row) => { const artist = cleanArtist(row.artist); if (state.server && row.server !== state.server) return false; if (state.quality && row.quality !== state.quality) return false; if (state.artist && artist !== state.artist) return false; if (!q) return true; return [row.skinName,row.generalName,artist,row.server,row.quality].some((v) => String(v || "").toLowerCase().includes(q)); }).sort(compareRows); }
-    function renderStats(list) { const imageCount = list.filter((row) => firstImage(row)).length; const classicCount = list.filter((row) => row.skinName === "经典形象").length; $("stats").innerHTML = [[list.length,"当前结果"],[new Set(list.map((r) => r.generalName)).size,"武将"],[imageCount,"有图"],[classicCount,"经典形象"]].map(([n,label]) => `<div class="stat"><b>${n}</b><span>${label}</span></div>`).join(""); $("subtitle").textContent = `数据源：batch_skin_api_trial.json · 总计 ${rows.length} 条 · 默认从新到旧`; }
-    function renderCard(row,index) { const img = firstImage(row); const artist = cleanArtist(row.artist); const caption = `${row.skinName} · ${row.generalName} · ${row.server}`; const media = img ? `<button class="thumbBtn" data-img="${esc(img)}" data-caption="${esc(caption)}"><img src="${esc(img)}" loading="lazy" alt="${esc(caption)}"></button>` : `<div class="noImage">暂无图片</div>`; return `<article class="card" data-index="${index}">${media}<div class="cardBody"><div class="skinName">${esc(row.skinName)}</div><div class="general">${esc(row.generalName)}</div><div class="meta"><span class="tag">${esc(row.server)}</span><span class="tag">${esc(row.quality || "未知")}</span>${row.skinName === "经典形象" ? '<span class="tag">经典形象</span>' : ''}</div>${artist ? `<div class="artist">画师：${esc(artist)}</div>` : ''}</div></article>`; }
-    function renderTable(list) { const body = list.map((row) => { const img = firstImage(row); const artist = cleanArtist(row.artist); const imageCell = img ? `<img class="mini" src="${esc(img)}" data-img="${esc(img)}" data-caption="${esc(row.skinName + ' · ' + row.generalName + ' · ' + row.server)}" loading="lazy" alt="${esc(row.skinName)}">` : ""; return `<tr><td>${imageCell}</td><td>${esc(row.skinName)}</td><td>${esc(row.generalName)}</td><td>${esc(row.server)}</td><td>${esc(row.quality || "未知")}</td><td>${esc(artist)}</td><td>${esc((row.sortTimestamp || "").slice(0,10))}</td><td><a href="${esc(row.sourceUrl)}" target="_blank" rel="noreferrer">来源</a></td></tr>`; }).join(""); return `<table><thead><tr><th>图</th><th>皮肤</th><th>武将</th><th>服务器</th><th>品质</th><th>画师</th><th>时间</th><th>页面</th></tr></thead><tbody>${body}</tbody></table>`; }
-    function render() { const list = filteredRows(); renderStats(list); $("emptyView").style.display = list.length ? "none" : "block"; $("gridView").style.display = state.view === "grid" && list.length ? "grid" : "none"; $("tableView").style.display = state.view === "table" && list.length ? "block" : "none"; if (state.view === "grid") $("gridView").innerHTML = list.map(renderCard).join(""); if (state.view === "table") $("tableView").innerHTML = renderTable(list); }
-    function openLightbox(src, caption) { if (!src) return; $("lightboxImage").src = src; $("lightboxImage").alt = caption || "皮肤图片"; $("lightboxCaption").textContent = caption || ""; $("lightbox").classList.add("open"); $("lightbox").setAttribute("aria-hidden", "false"); }
-    function closeLightbox() { $("lightbox").classList.remove("open"); $("lightbox").setAttribute("aria-hidden", "true"); $("lightboxImage").src = ""; }
-    function bindEvents() { $("searchInput").addEventListener("input", (e) => { state.q = e.target.value; render(); }); $("serverFilter").addEventListener("change", (e) => { state.server = e.target.value; render(); }); $("qualityFilter").addEventListener("change", (e) => { state.quality = e.target.value; render(); }); $("artistFilter").addEventListener("change", (e) => { state.artist = e.target.value; render(); }); $("sortSelect").addEventListener("change", (e) => { state.sort = e.target.value; render(); }); $("gridBtn").addEventListener("click", () => { state.view = "grid"; $("gridBtn").classList.add("active"); $("tableBtn").classList.remove("active"); render(); }); $("tableBtn").addEventListener("click", () => { state.view = "table"; $("tableBtn").classList.add("active"); $("gridBtn").classList.remove("active"); render(); }); document.addEventListener("click", (e) => { const target = e.target.closest("[data-img]"); if (target) openLightbox(target.dataset.img, target.dataset.caption); if (e.target === $("lightbox")) closeLightbox(); }); $("closeLightbox").addEventListener("click", closeLightbox); document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLightbox(); }); }
-    loadData().then((data) => { rows = data.map((row) => ({...row, artist: cleanArtist(row.artist)})); initFilters(); bindEvents(); render(); }).catch((err) => { $("subtitle").textContent = err.message; $("emptyView").style.display = "block"; $("emptyView").textContent = "数据读取失败"; });
-  </script>
+  <header><div class="wrap">
+    <div class="topbar"><div><h1>三服皮肤合集</h1><p id="subtitle" class="muted">读取数据中</p></div><div id="stats" class="stats" aria-live="polite"></div></div>
+    <div class="filters">
+      <input id="searchInput" type="search" aria-label="搜索皮肤、武将、画师" placeholder="搜索皮肤、武将、画师">
+      <select id="serverFilter" aria-label="服务器"><option value="">全部服务器</option></select>
+      <select id="qualityFilter" aria-label="品质"><option value="">全部品质</option></select>
+      <select id="artistFilter" aria-label="画师"><option value="">全部画师</option></select>
+      <select id="sortSelect" aria-label="排序"><option value="newest">从新到旧</option><option value="quality">品质排序</option><option value="general">武将排序</option><option value="skin">皮肤排序</option><option value="artist">画师排序</option></select>
+      <div class="views" role="group" aria-label="视图"><button id="gridBtn" aria-pressed="true">卡片</button><button id="tableBtn" aria-pressed="false">表格</button></div>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <div class="resultbar"><span id="resultCount" aria-live="polite"></span><button id="resetFilters">重置筛选</button></div>
+    <div id="gridView" class="grid"></div><div id="tableView" class="tableWrap" hidden></div>
+    <div id="emptyView" class="empty" hidden>没有匹配结果</div>
+    <div id="loadError" class="empty" hidden><p id="errorMessage"></p><button id="chooseData">选择数据文件</button><input id="dataFile" type="file" accept=".json,application/json" hidden></div>
+    <nav class="pagination" aria-label="翻页"><button id="prevPage">上一页</button><span id="pageInfo"></span><button id="nextPage">下一页</button></nav>
+  </main>
+  <dialog id="lightbox" aria-labelledby="lightboxTitle">
+    <div class="lightboxLayout">
+      <div class="imageStage"><img id="lightboxImage" alt=""><span id="imageError" hidden>此图片暂时无法加载</span></div>
+      <section class="detail"><div class="detailTop"><h2 id="lightboxTitle"></h2><button id="closeLightbox" aria-label="关闭" title="关闭">×</button></div>
+        <p id="lightboxGeneral" class="muted"></p><div id="lightboxServers" class="meta"></div>
+        <div class="imageNav"><button id="prevImage" aria-label="上一张">‹</button><span id="imageInfo"></span><button id="nextImage" aria-label="下一张">›</button></div>
+        <div id="imageList" class="imageList"></div><div id="sourceList" class="sourceList"></div>
+      </section>
+    </div>
+  </dialog>
+  <script src="gallery-model.js"></script>
+  <script src="gallery.js"></script>
 </body>
 </html>

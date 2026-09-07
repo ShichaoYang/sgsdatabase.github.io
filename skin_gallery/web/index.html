@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>三服皮肤合集</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+  <header><div class="wrap">
+    <div class="topbar"><div><h1>三服皮肤合集</h1><p id="subtitle" class="muted">读取数据中</p></div><div id="stats" class="stats" aria-live="polite"></div></div>
+    <div class="filters">
+      <input id="searchInput" type="search" aria-label="搜索皮肤、武将、画师" placeholder="搜索皮肤、武将、画师">
+      <select id="serverFilter" aria-label="服务器"><option value="">全部服务器</option></select>
+      <select id="qualityFilter" aria-label="品质"><option value="">全部品质</option></select>
+      <select id="artistFilter" aria-label="画师"><option value="">全部画师</option></select>
+      <select id="sortSelect" aria-label="排序"><option value="newest">从新到旧</option><option value="quality">品质排序</option><option value="general">武将排序</option><option value="skin">皮肤排序</option><option value="artist">画师排序</option></select>
+      <div class="views" role="group" aria-label="视图"><button id="gridBtn" aria-pressed="true">卡片</button><button id="tableBtn" aria-pressed="false">表格</button></div>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <div class="resultbar"><span id="resultCount" aria-live="polite"></span><button id="resetFilters">重置筛选</button></div>
+    <div id="gridView" class="grid"></div><div id="tableView" class="tableWrap" hidden></div>
+    <div id="emptyView" class="empty" hidden>没有匹配结果</div>
+    <div id="loadError" class="empty" hidden><p id="errorMessage"></p><button id="chooseData">选择数据文件</button><input id="dataFile" type="file" accept=".json,application/json" hidden></div>
+    <nav class="pagination" aria-label="翻页"><button id="prevPage">上一页</button><span id="pageInfo"></span><button id="nextPage">下一页</button></nav>
+  </main>
+  <dialog id="lightbox" aria-labelledby="lightboxTitle">
+    <div class="lightboxLayout">
+      <div class="imageStage"><img id="lightboxImage" alt=""><span id="imageError" hidden>此图片暂时无法加载</span></div>
+      <section class="detail"><div class="detailTop"><h2 id="lightboxTitle"></h2><button id="closeLightbox" aria-label="关闭" title="关闭">×</button></div>
+        <p id="lightboxGeneral" class="muted"></p><div id="lightboxServers" class="meta"></div>
+        <div class="imageNav"><button id="prevImage" aria-label="上一张">‹</button><span id="imageInfo"></span><button id="nextImage" aria-label="下一张">›</button></div>
+        <div id="imageList" class="imageList"></div><div id="sourceList" class="sourceList"></div>
+      </section>
+    </div>
+  </dialog>
+  <script src="gallery-model.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>

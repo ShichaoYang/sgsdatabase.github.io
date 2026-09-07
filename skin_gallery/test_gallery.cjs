@@ -1,0 +1,11 @@
+const assert = require("node:assert/strict");
+const {filterRows, imagesFor} = require("./web/gallery-model.js");
+const row = {id:"one",skinName:"测试",generalName:"刘备",generalNames:["刘备","威刘备"],artists:["甲","乙"],qualities:["传说"],sortTimestamp:"2025-01-01",sources:[{serverCode:"sgs",quality:"传说",artist:"甲"},{serverCode:"msgs",quality:"史诗",artist:"乙"}],images:[{serverCodes:["sgs"]},{serverCodes:["msgs"]}]};
+assert.equal(filterRows([row],{server:"sgs"}).length,1);
+assert.equal(filterRows([row],{server:"msgs"}).length,1);
+assert.equal(filterRows([row],{server:"sgsol"}).length,0);
+assert.equal(filterRows([row],{server:"sgs",artist:"乙"}).length,0);
+assert.equal(filterRows([row],{q:"威刘备"}).length,1);
+assert.equal(imagesFor(row,{server:"msgs"}).length,1);
+assert.equal(filterRows([row],{q:"杀"}).length,0);
+console.log("Gallery filtering tests passed");
